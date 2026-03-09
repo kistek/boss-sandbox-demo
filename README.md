@@ -7,5 +7,5 @@ Demo Repo for https://sandbox.boss.dev/
 If you have ideas on monetization strategies or new features that could drive revenue:
 
 1. Open a pull request with your proposed change.
-2. Tag the maintainers for review.
+2. Request a review from the repository owner.
 3. Help improve the project and community.
